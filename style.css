@@ -23,3 +23,8 @@
 .header-cta{border-color:#ef334055}.header-cta:hover{background:var(--lime);border-color:var(--lime);color:#16090b}.button-primary{box-shadow:0 8px 30px #ef334022}
 @media(max-width:760px){.audience-strip{grid-template-columns:1fr;margin-top:24px}.audience-strip a{min-height:75px;border-right:0;border-bottom:1px solid var(--line);padding:15px 18px}.audience-strip a:last-child{border-bottom:0}}
 @media(max-width:520px){.wordmark img{width:36px;height:36px;margin-right:8px}.wordmark small{font-size:.46rem}}
+
+/* Fail-safe rendering: never leave visitors behind a loader or hidden content */
+html.js .reveal-up{opacity:1;transform:none}
+.preloader{animation:preloaderFailsafe .01s linear 2.4s forwards}
+@keyframes preloaderFailsafe{to{opacity:0;visibility:hidden;pointer-events:none}}
