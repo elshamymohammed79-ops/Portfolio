@@ -45,7 +45,7 @@ const translations = {
       description:
         "Flutter Developer | FCI Student at Zagazig National University | Learning Firebase & Cubit | Building Android & iOS Mobile Apps",
       downloadCv: "Download CV",
-      showProjects: "Show Projects",
+      showProjects: "View Projects",
       whatsappCta: "WhatsApp",
       freelanceYardTitle: "Freelance Yard",
       freelanceYardSubtitle: "Work With Me Across Top Platforms",
@@ -69,7 +69,7 @@ const translations = {
       title: "Education",
       degree: "Bachelor's Degree in Computer Science",
       university: "Zagazig National University",
-      yearText: "rd Year - Present",
+      yearText: "th Year – Present",
       gradeLabel: "Grade:",
       gpaLabel: "GPA:",
     },
@@ -109,8 +109,8 @@ const translations = {
       problem: "Problem Solving",
     },
     feedback: {
-      title: "Feedback",
-      subtitle: "What people say",
+      title: "How I Work",
+      subtitle: "My approach to development",
       n1: "Mohamed Hassan",
       n2: "Ahmed Samir",
       n3: "Sarah Nour",
