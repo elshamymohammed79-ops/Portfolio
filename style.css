@@ -98,3 +98,17 @@ html.js .reveal-up{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){
   .preloader{animation:none}
 }
+
+
+/* Header contact chooser */
+.header-contact-menu{position:relative;margin-left:auto}
+.header-contact-menu summary{list-style:none;cursor:pointer}
+.header-contact-menu summary::-webkit-details-marker{display:none}
+.header-contact-menu summary i{transition:transform .2s}
+.header-contact-menu[open] summary i{transform:rotate(180deg)}
+.header-contact-options{position:absolute;right:0;top:calc(100% + 12px);width:176px;padding:7px;background:#171114;border:1px solid #ffffff24;box-shadow:0 16px 38px #0009;z-index:80}
+.header-contact-options a{display:flex;align-items:center;gap:11px;padding:12px;color:#eee3e7;font:500 .72rem var(--mono);letter-spacing:.04em;transition:background .2s,color .2s}
+.header-contact-options a:hover{background:#ef334018;color:#ff6972}
+.header-contact-options i{width:16px;text-align:center;color:#ef3340;font-size:.9rem}
+@media(max-width:760px){.header-contact-menu{margin-left:auto;margin-right:14px}.header-contact-menu .header-cta{margin:0;padding:10px 12px;font-size:.58rem}.header-contact-options{right:-8px}}
+@media(max-width:520px){.header-contact-menu .header-cta{font-size:.58rem;padding:11px 10px}.header-contact-menu .header-cta i{font-size:.65rem;margin-left:5px}}
