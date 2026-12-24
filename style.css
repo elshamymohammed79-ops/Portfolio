@@ -310,3 +310,66 @@ body{background:var(--bg);color:var(--text)}
  .hero-verse.is-floating p{font-size:clamp(.9rem,3.4vw,1.2rem);white-space:normal}
  .verse-ornament{font-size:.65rem}
 }
+
+/* Header spacing: keep the brand name clear of the navigation. */
+.site-header{display:grid;grid-template-columns:minmax(205px,1fr) auto minmax(145px,1fr);column-gap:clamp(18px,3vw,46px)}
+.wordmark{min-width:205px;white-space:nowrap;justify-self:start}
+.main-nav{justify-self:center;gap:clamp(18px,2.5vw,38px);white-space:nowrap}
+.header-contact-menu{justify-self:end}
+@media(max-width:900px) and (min-width:761px){
+ .site-header{grid-template-columns:minmax(185px,1fr) auto minmax(115px,1fr);column-gap:14px}
+ .wordmark{min-width:185px}
+ .wordmark small{font-size:.48rem}
+ .main-nav{gap:16px}
+ .main-nav a{font-size:.7rem}
+ .header-cta{padding:11px 12px;font-size:.6rem}
+}
+@media(max-width:760px){
+ .site-header{display:flex;justify-content:space-between;gap:12px}
+ .wordmark{min-width:0}
+ .header-contact-menu{margin-left:auto}
+}
+/* Portrait card becomes a compact, structured identity panel. */
+.hero-visual{isolation:isolate;overflow:visible}
+.portrait-card{width:76%;height:84%;transform:none;border-radius:5px;background:#142630;box-shadow:0 28px 90px #020a10aa;border:1px solid #78cddd44}
+.portrait-card img{filter:none;object-position:center 24%}
+.portrait-card:hover img{filter:none;transform:scale(1.025)}
+.portrait-card:before{inset:10px;border:1px solid #ffffff35}
+.portrait-shade{inset:35% 0 0;background:linear-gradient(180deg,transparent 0%,#07151de8 100%)}
+.portrait-info{position:absolute;z-index:3;left:27px;right:27px;bottom:25px;display:flex;flex-direction:column;gap:10px}
+.portrait-kicker{font:500 .55rem var(--mono);letter-spacing:.12em;color:#8bd9e7}
+.portrait-info>strong{font:700 clamp(1.35rem,2.4vw,2rem)/.98 var(--display);letter-spacing:-.055em;color:#f3f8fa}
+.portrait-meta{display:grid;gap:7px;padding-top:12px;border-top:1px solid #ffffff30}
+.portrait-meta span{display:flex;align-items:center;gap:8px;font:500 .52rem var(--mono);letter-spacing:.055em;color:#d4e3e8}
+.portrait-meta i{width:13px;color:#75cede;text-align:center}
+.orbit{border-color:#69c9db45}
+.orbit-one{width:100%;animation:orbit 58s linear infinite}
+.orbit-two{width:91%;border-color:#69c9db32;animation:orbit 76s linear infinite reverse}
+.orbit-one:after{background:#69d5e5;box-shadow:0 0 18px #69d5e588}
+.orbit-badge{position:absolute;z-index:5;display:flex;align-items:center;gap:9px;padding:11px 14px;border:1px solid #72cddd66;border-radius:3px;background:rgba(17,34,44,.94);color:#eaf8fb;box-shadow:0 12px 32px #020a1080;backdrop-filter:blur(10px);font:500 .62rem var(--mono);letter-spacing:.1em;white-space:nowrap;animation:badgeFloat 6s ease-in-out infinite}
+.orbit-badge i{font-size:.95rem;color:#72d2e2}
+.orbit-badge-flutter{top:13%;right:-1%;animation-delay:-1.2s}
+.orbit-badge-dart{bottom:17%;left:-2%;animation-delay:-3.1s}
+.orbit-badge-identity{top:49%;left:-9%;animation-delay:-4.4s}
+@keyframes badgeFloat{0%,100%{transform:translate3d(0,0,0) rotate(-1deg)}50%{transform:translate3d(0,-10px,0) rotate(1deg)}}
+.visual-index{display:flex;align-items:center;gap:9px;right:1%;bottom:-1%;color:#8daab4}
+.visual-index i{font-size:1rem;color:#72d2e2}
+@media(max-width:1000px){
+ .hero-visual{max-width:420px;min-height:390px}
+ .orbit-badge{padding:9px 11px;font-size:.56rem}
+ .orbit-badge-identity{left:-5%}
+}
+@media(max-width:760px){
+ .hero-visual{width:min(100%,440px);margin:12px auto 25px;min-height:440px;height:480px}
+ .portrait-card{width:72%;height:80%}
+ .orbit-badge-identity{left:-2%}
+ .portrait-info{left:20px;right:20px;bottom:20px}
+ .portrait-meta span{font-size:.48rem}
+}
+@media(max-width:420px){
+ .hero-visual{min-height:390px;height:410px}
+ .orbit-badge{padding:8px 9px;font-size:.49rem;gap:6px}
+ .orbit-badge-identity{left:-1%}
+ .portrait-info{left:15px;right:15px;bottom:17px}
+ .portrait-meta span{font-size:.43rem}
+}
