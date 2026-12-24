@@ -76,3 +76,7 @@ const updateVersePosition=()=>{
 };
 window.addEventListener("scroll",updateVersePosition,{passive:true});
 updateVersePosition();
+
+/* Close the header contact popover after choosing an action. */
+const contactMenu=document.querySelector(".header-contact-menu");
+if(contactMenu){contactMenu.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>contactMenu.removeAttribute("open")));}
