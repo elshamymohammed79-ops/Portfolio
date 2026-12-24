@@ -112,3 +112,53 @@ html.js .reveal-up{opacity:1;transform:none}
 .header-contact-options i{width:16px;text-align:center;color:#ef3340;font-size:.9rem}
 @media(max-width:760px){.header-contact-menu{margin-left:auto;margin-right:14px}.header-contact-menu .header-cta{margin:0;padding:10px 12px;font-size:.58rem}.header-contact-options{right:-8px}}
 @media(max-width:520px){.header-contact-menu .header-cta{font-size:.58rem;padding:11px 10px}.header-contact-menu .header-cta i{font-size:.65rem;margin-left:5px}}
+
+
+/* Quranic opening verse — inspired by the LinkedIn cover calligraphy */
+.hero-verse{
+  width:fit-content;
+  max-width:100%;
+  margin:0 0 36px;
+  padding:2px 0 0;
+  color:#d8c58f;
+  text-align:center;
+  position:relative;
+  isolation:isolate;
+}
+.hero-verse p{
+  margin:8px 0 5px;
+  font-family:"Aref Ruqaa","Amiri",serif;
+  font-size:clamp(1.8rem,3.2vw,2.8rem);
+  font-weight:700;
+  line-height:1.65;
+  letter-spacing:0;
+  text-shadow:0 2px 18px rgba(216,197,143,.12);
+}
+.verse-ornament{
+  display:block;
+  color:#a99462;
+  font-family:"Aref Ruqaa",serif;
+  font-size:.78rem;
+  letter-spacing:.28em;
+  opacity:.88;
+  white-space:nowrap;
+}
+.verse-ornament-top{
+  font-family:var(--mono);
+  font-size:.57rem;
+  letter-spacing:.24em;
+}
+.verse-ornament-bottom{
+  font-size:1rem;
+  line-height:1;
+  margin-top:3px;
+}
+@media(max-width:760px){
+  .hero-verse{margin:0 auto 30px;width:100%}
+  .hero-verse p{font-size:clamp(1.65rem,6vw,2.35rem)}
+  .verse-ornament-top{font-size:.48rem;letter-spacing:.12em}
+}
+@media(max-width:420px){
+  .hero-verse p{font-size:1.55rem}
+  .verse-ornament-top{font-size:.39rem;letter-spacing:.07em}
+}
