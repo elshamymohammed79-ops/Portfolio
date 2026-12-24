@@ -99,11 +99,50 @@ const translations={
   messageMe:"راسلني على واتساب"
  }
 };
+const richTranslations={
+ en:{
+  ".hero-title":'I build<br>products that <em>work.</em>',
+  ".work-section .section-heading h2":'Things I\'ve<br><span class="muted-heading">been building<span class="lime-dot">.</span></span>',
+  ".about-section .section-heading h2":'Curious by nature.<br><span class="muted-heading">Builder by choice<span class="lime-dot">.</span></span>',
+  ".toolkit-section .section-heading h2":'Tools I use.<br><span class="muted-heading">Skills I keep sharpening<span class="lime-dot">.</span></span>',
+  ".principles-top h2":'Good work is more<br>than good-looking UI<span class="lime-dot">.</span>',
+  ".contact-card h2":'Let\'s build<br><span>something meaningful.</span>',
+  ".featured-info h3":"Tawaq3.",
+  ".project-grid article:nth-child(1) h3":"Khabr — Weather & News",
+  ".project-grid article:nth-child(2) h3":"Todo App",
+  ".project-grid article:nth-child(3) h3":"YumQuick",
+  ".about-statement p":"I enjoy taking a problem, breaking it down, and shaping it into something people can actually use.",
+  ".toolkit-grid article:nth-child(1) h3":"Mobile Development",
+  ".toolkit-grid article:nth-child(2) h3":"State & Architecture",
+  ".toolkit-grid article:nth-child(3) h3":"Backend & Data",
+  ".toolkit-grid article:nth-child(4) h3":"Tools & Workflow"
+ },
+ ar:{
+  ".hero-title":'أحوّل الأفكار إلى<br>تطبيقات <em>تعمل.</em>',
+  ".work-section .section-heading h2":'مشاريع<br><span class="muted-heading">اشتغلت عليها<span class="lime-dot">.</span></span>',
+  ".about-section .section-heading h2":'فضولي بطبيعتي.<br><span class="muted-heading">وبحب أبني وأطوّر<span class="lime-dot">.</span></span>',
+  ".toolkit-section .section-heading h2":'أدوات بستخدمها.<br><span class="muted-heading">ومهارات بطورها باستمرار<span class="lime-dot">.</span></span>',
+  ".principles-top h2":'الشغل الجيد<br>أكبر من مجرد واجهة جميلة<span class="lime-dot">.</span>',
+  ".contact-card h2":'يلا نبني<br><span>حاجة ليها معنى.</span>',
+  ".featured-info h3":"توقع — Tawaq3.",
+  ".project-grid article:nth-child(1) h3":"خبر — أخبار وطقس",
+  ".project-grid article:nth-child(2) h3":"تاسك ماستر — إدارة المهام",
+  ".project-grid article:nth-child(3) h3":"يَم كويك — تطبيق طلب الطعام",
+  ".about-statement p":"بحب أفهم المشكلة وأقسمها لخطوات، وبعدها أحولها لحاجة الناس تقدر تستخدمها فعلًا.",
+  ".toolkit-grid article:nth-child(1) h3":"تطوير تطبيقات الموبايل",
+  ".toolkit-grid article:nth-child(2) h3":"إدارة الحالة والمعمارية",
+  ".toolkit-grid article:nth-child(3) h3":"الـ Backend والبيانات",
+  ".toolkit-grid article:nth-child(4) h3":"الأدوات وسير العمل"
+ }
+};
 function setLanguage(lang){
  const dict=translations[lang]||translations.en;
  document.querySelectorAll("[data-i18n]").forEach(el=>{
   const value=dict[el.dataset.i18n];
   if(value!==undefined) el.textContent=value;
+ });
+ Object.entries(richTranslations[lang]||richTranslations.en).forEach(([selector,value])=>{
+  const el=document.querySelector(selector);if(el)el.innerHTML=value;
  });
  root.lang=lang;root.dir=lang==="ar"?"rtl":"ltr";
  languageToggle.textContent=lang==="ar"?"EN":"عربي";
