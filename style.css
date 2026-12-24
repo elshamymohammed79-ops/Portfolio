@@ -373,3 +373,30 @@ body{background:var(--bg);color:var(--text)}
  .portrait-info{left:15px;right:15px;bottom:17px}
  .portrait-meta span{font-size:.43rem}
 }
+
+/* Premium journey section */
+.journey-section{padding-top:125px;padding-bottom:120px}
+.journey-layout{display:grid;grid-template-columns:.78fr 1.22fr;gap:clamp(45px,8vw,120px);margin-top:65px}
+.journey-intro{position:sticky;top:125px;align-self:start;padding:30px 0}
+.journey-index,.journey-date{font-size:.62rem;letter-spacing:.15em;color:#78cbdc}
+.journey-intro h3{font:600 clamp(2rem,3.2vw,3.15rem)/1.12 var(--display);letter-spacing:-.05em;margin:25px 0 18px}
+.journey-intro p,.journey-content p{color:#aebdc5;line-height:1.85;font-size:.88rem}
+.journey-intro .text-link{display:inline-flex;margin-top:22px}
+.journey-timeline{position:relative;padding-left:30px}
+.journey-timeline:before{content:"";position:absolute;left:5px;top:8px;bottom:30px;width:1px;background:linear-gradient(#65c8da88,#65c8da15)}
+.journey-item{position:relative;padding:0 0 48px 24px}
+.journey-marker{position:absolute;left:-30px;top:3px;width:11px;height:11px;border:2px solid #70d0df;background:#101c25;border-radius:50%;box-shadow:0 0 0 5px #65c8da12}
+.journey-content{padding:25px 28px;border:1px solid #ffffff13;background:linear-gradient(145deg,#192b35,#14232c);border-radius:5px;transition:border-color .3s,transform .3s}
+.journey-content:hover{border-color:#65c8da66;transform:translateY(-3px)}
+.journey-type{font:500 .58rem var(--mono);letter-spacing:.12em;color:#78cbdc}
+.journey-content h3{font:600 1.2rem var(--display);margin:12px 0 9px;letter-spacing:-.025em}
+.journey-content p{font-size:.8rem;margin:0 0 17px}
+.journey-content .tag-list{margin-top:0}
+.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.contact-secondary{display:inline-flex;align-items:center;gap:9px;padding:12px 16px;border:1px solid #ffffff30;color:#e5f0f3;font:500 .65rem var(--mono);letter-spacing:.06em;transition:.25s}
+.contact-secondary:hover{border-color:#73d0e0;color:#8bd9e7;background:#55bfd510}
+.contact-bottom{margin-top:34px}
+.site-footer .brand-monogram{flex:none}
+@media(max-width:900px){.journey-layout{grid-template-columns:1fr;gap:28px}.journey-intro{position:static;padding:0;max-width:650px}.journey-section{padding-top:95px;padding-bottom:90px}}
+@media(max-width:760px){.journey-timeline{padding-left:23px}.journey-item{padding-left:18px;padding-bottom:30px}.journey-marker{left:-23px}.journey-content{padding:21px 18px}.journey-content h3{font-size:1.08rem}.journey-content p{font-size:.76rem}.contact-actions{flex-direction:column;align-items:stretch}.contact-secondary{justify-content:center}}
+@media(prefers-reduced-motion:reduce){.journey-content{transition:none}}
