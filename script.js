@@ -80,3 +80,30 @@ updateVersePosition();
 /* Close the header contact popover after choosing an action. */
 const contactMenu=document.querySelector(".header-contact-menu");
 if(contactMenu){contactMenu.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>contactMenu.removeAttribute("open")));}
+
+
+/* Reading progress + gentle staggered entrances */
+const progressBar=document.createElement("div");
+progressBar.className="reading-progress";
+progressBar.setAttribute("aria-hidden","true");
+document.body.prepend(progressBar);
+let progressTick=false;
+const updateReadingProgress=()=>{
+ if(progressTick)return;
+ progressTick=true;
+ requestAnimationFrame(()=>{
+  const max=document.documentElement.scrollHeight-window.innerHeight;
+  const ratio=max>0?window.scrollY/max:0;
+  progressBar.style.transform="scaleX("+Math.min(1,Math.max(0,ratio))+")";
+  progressTick=false;
+ });
+};
+window.addEventListener("scroll",updateReadingProgress,{passive:true});
+window.addEventListener("resize",updateReadingProgress,{passive:true});
+updateReadingProgress();
+
+if(!reduceMotion){
+ document.querySelectorAll(".project-grid .project-card,.toolkit-grid .toolkit-card,.principles-grid .principle").forEach((item,index)=>{
+  item.style.transitionDelay=(index%4)*55+"ms";
+ });
+}
