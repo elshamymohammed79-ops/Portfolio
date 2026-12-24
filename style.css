@@ -162,3 +162,119 @@ html.js .reveal-up{opacity:1;transform:none}
   .hero-verse p{font-size:1.55rem}
   .verse-ornament-top{font-size:.39rem;letter-spacing:.07em}
 }
+
+
+/* Updated LinkedIn-inspired identity: deep navy, cyan, silver and restrained gold */
+:root{
+ --bg:#101c25;--panel:#172630;--panel-2:#1d2d37;--text:#f2f5f6;--muted:#aebdc5;
+ --line:rgba(189,211,220,.15);--lime:#55bfd5;--lime-dark:#248ca5;
+ --mono:"DM Mono",monospace;--display:"Space Grotesk",sans-serif;--body:"Manrope",sans-serif;
+ --gold:#d8c58f;--cyan:#55bfd5;
+}
+body{background:var(--bg);color:var(--text)}
+::selection{background:var(--cyan);color:#07141b}
+.cursor-glow{background:radial-gradient(circle,rgba(85,191,213,.12),transparent 68%)}
+.preloader-line i{background:var(--cyan)}
+.preloader-mark span,.wordmark>span{color:var(--cyan)}
+.main-nav{background:#101c25}
+.main-nav a{color:#c6d4da}
+.hero-topline>span:first-child{color:#d9e4e8}
+.hero-intro,.section-aside,.featured-info>p,.project-card>p,.about-details>p,.principle p{color:#b4c3ca}
+.hero-social,.hero-bottom,.work-footnote,.site-footer{color:#91a4ae}
+.text-link{border-color:#55bfd555;color:#e2edf1}
+.button-primary{background:var(--cyan);color:#08171e;box-shadow:0 8px 30px #55bfd522}
+.button-primary:hover{background:#8bd9e7;color:#07141b}
+.header-cta{border-color:#55bfd555;color:#e3edf0}
+.header-cta:hover{background:var(--cyan);border-color:var(--cyan);color:#08171e}
+.audience-strip{background:linear-gradient(110deg,#1a2b35,#111f28)}
+.audience-strip a:hover{background:#55bfd512}
+.audience-kicker{color:#78cbdc}
+.audience-strip i,.project-visit,.small-link{color:var(--cyan)}
+.ticker{background:#0c1720}
+.ticker span{color:#c2d1d7}
+.featured-visual{background:radial-gradient(ellipse at 50% 52%,#244c5b 0%,#1a303b 48%,#101c25 100%)}
+.featured-visual:after{background:radial-gradient(circle at center,transparent 25%,#101c2599 100%)}
+.live-pill{color:#9ce5ef}
+.team-crest.crest-red{background:#a83e4a}
+.team-crest.crest-blue{background:#276c9d}
+.probability-panel{background:#0b1922dd}
+.project-points span{color:#d6e2e6}
+.tag-list span{color:#c5d5dc;border-color:#ffffff1c}
+.project-card{background:#172630}
+.project-card:hover{border-color:#55bfd580}
+.project-image{background:#1c303a}
+.about-statement{background:linear-gradient(145deg,#276c7d,#173c4b);color:#fff}
+.about-statement .mono{color:#c3e8ee}
+.toolkit-section{background:#0d1922}
+.toolkit-card{background:#172630}
+.toolkit-card p,.currently-learning{color:#adbdc5}
+.toolkit-number{color:#78cbdc}
+.principle>span{color:#75cddd}
+.contact-card{background:radial-gradient(ellipse at 90% 10%,#245161 0%,transparent 45%),linear-gradient(135deg,#1a2d37,#101c25);color:#f2f5f6;border:1px solid #55bfd544}
+.contact-card:after{color:#55bfd50b}
+.contact-card .eyebrow{color:#83d8e6}
+.contact-card h2 span{color:#73d0e0}
+.contact-copy{color:#c0d0d6}
+.contact-button{background:var(--cyan);color:#08171e}
+.contact-button:hover{background:#8bd9e7;color:#07141b}
+.contact-bottom{border-color:#ffffff24;color:#d5e1e5}
+.contact-bottom a:hover{color:#8bd9e7}
+.header-contact-options{background:#172630}
+.header-contact-options a{color:#e4eef1}
+.header-contact-options a:hover{background:#55bfd512;color:#8bd9e7}
+.header-contact-options i{color:var(--cyan)}
+.hero-verse{color:var(--gold)}
+.verse-ornament{color:#b8a675}
+.portrait-card{background:#1a2b35}
+.note-icon{background:#173e4b;color:#80d7e5}
+.note-icon.lime{background:var(--cyan);color:#07171e}
+.back-top:hover{background:var(--cyan);color:#07171e}
+.display-controls{display:flex;align-items:center;gap:8px;margin-left:14px}
+.display-controls button{height:40px;min-width:40px;border:1px solid var(--line);background:var(--panel);color:var(--text);cursor:pointer;transition:.2s}
+.display-controls button:hover{border-color:var(--cyan);color:var(--cyan)}
+.language-toggle{font:500 .68rem var(--mono);padding:0 11px}
+.theme-toggle{font-size:.9rem}
+.hero-verse{margin-bottom:26px}
+.hero-verse p{font-size:clamp(1.9rem,3.4vw,2.85rem)}
+.portrait-card img{object-position:center 28%}
+html[data-theme="light"]{
+ color-scheme:light;
+ --bg:#f2f5f6;--panel:#ffffff;--panel-2:#e8eef1;--text:#172630;--muted:#647782;
+ --line:rgba(23,38,48,.14);--lime:#168da8;--lime-dark:#11748b;
+}
+html[data-theme="light"] body{background:var(--bg);color:var(--text)}
+html[data-theme="light"] .site-header{background:rgba(242,245,246,.9);border-color:var(--line)}
+html[data-theme="light"] .main-nav{background:#f2f5f6}
+html[data-theme="light"] .main-nav a,html[data-theme="light"] .header-cta{color:#263d49}
+html[data-theme="light"] .preloader{background:#f2f5f6;color:#172630}
+html[data-theme="light"] .preloader p{color:#647782}
+html[data-theme="light"] .audience-strip{background:linear-gradient(110deg,#fff,#eaf1f4)}
+html[data-theme="light"] .audience-strip a{border-color:var(--line)}
+html[data-theme="light"] .audience-strip strong{color:#172630}
+html[data-theme="light"] .ticker{background:#e3edf1}
+html[data-theme="light"] .ticker span{color:#35515e}
+html[data-theme="light"] .featured-info,html[data-theme="light"] .project-card,html[data-theme="light"] .toolkit-card{background:#fff;color:#172630}
+html[data-theme="light"] .featured-visual{background:radial-gradient(ellipse at 50% 52%,#d2eaf0 0%,#b7d6df 48%,#e8f0f3 100%)}
+html[data-theme="light"] .featured-visual:after{background:radial-gradient(circle at center,transparent 25%,#e8f0f399 100%)}
+html[data-theme="light"] .probability-panel{background:#17313dcc}
+html[data-theme="light"] .team span,html[data-theme="light"] .versus small,html[data-theme="light"] .match-top,html[data-theme="light"] .visual-foot{color:#294552}
+html[data-theme="light"] .about-statement{background:linear-gradient(145deg,#d6edf1,#b7dce4);color:#17313c}
+html[data-theme="light"] .about-statement .mono{color:#476773}
+html[data-theme="light"] .toolkit-section{background:#e7eef1}
+html[data-theme="light"] .contact-card{background:radial-gradient(ellipse at 90% 10%,#c4e6ed 0%,transparent 45%),linear-gradient(135deg,#fff,#e4eef1);color:#172630;border-color:#168da855}
+html[data-theme="light"] .contact-copy,html[data-theme="light"] .hero-intro,html[data-theme="light"] .section-aside,html[data-theme="light"] .featured-info>p,html[data-theme="light"] .project-card>p,html[data-theme="light"] .about-details>p,html[data-theme="light"] .principle p{color:#526873}
+html[data-theme="light"] .tag-list span{color:#36515d;border-color:#36515d30}
+html[data-theme="light"] .project-points span{color:#36515d}
+html[data-theme="light"] .header-contact-options{background:#fff;border-color:#d5e0e4}
+html[data-theme="light"] .header-contact-options a{color:#263d49}
+html[data-theme="light"] .display-controls button{background:#fff;color:#203944}
+html[data-theme="light"] .hero-verse{color:#987b3e}
+html[data-theme="light"] .verse-ornament{color:#a48a55}
+html[dir="rtl"] body{text-align:initial}
+html[dir="rtl"] .hero-copy,html[dir="rtl"] .section-heading,html[dir="rtl"] .about-details,html[dir="rtl"] .contact-card{text-align:right}
+html[dir="rtl"] .hero-verse{text-align:center;margin-inline-start:0}
+html[dir="rtl"] .hero-actions,html[dir="rtl"] .hero-social{direction:rtl}
+html[dir="rtl"] .section-heading h2,html[dir="rtl"] .principles-top h2{letter-spacing:0}
+html[dir="rtl"] .wordmark{direction:ltr}
+@media(max-width:760px){.display-controls{margin-left:auto;margin-right:10px}.header-contact-menu{margin-left:0}.hero-verse{margin-inline:auto}.hero-copy{text-align:center}.hero-actions,.hero-social{justify-content:center}}
+@media(max-width:520px){.display-controls{gap:5px;margin-right:7px}.display-controls button{height:36px;min-width:36px}.language-toggle{padding:0 8px;font-size:.62rem}}
